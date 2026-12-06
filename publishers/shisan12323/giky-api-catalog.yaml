@@ -1,0 +1,14 @@
+ns: shisan12323
+name: giky-api-catalog
+title: Giky API Catalog
+summary: Inspect public media model schemas, price units and the async task contract without an API key.
+type: collection
+category: ai
+version-tracking: manual
+versions:
+  - version: 1.0.0
+    source:
+      url: https://github.com/shisan12323/giky-api-postman-starter
+      type: git
+      subdir: guides/bruno-giky-catalog
+      ref: bruno-giky-catalog-v1.0.0
